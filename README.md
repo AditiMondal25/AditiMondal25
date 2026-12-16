@@ -105,7 +105,7 @@
 
 <p align="center">
   <a href="https://open.spotify.com/user/q92844u0do3utmdk3081rz1m0">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=q92844u0do3utmdk3081rz1m0&count=5&unique=true" alt="Spotify Recently Played" />
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=q92844u0do3utmdk3081rz1m0&count=5&unique=true&v=2" alt="Spotify Recently Played" />
   </a>
 </p>
 
