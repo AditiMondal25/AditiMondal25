@@ -6,7 +6,7 @@
 </p>
 
 - 🔭 **Currently building:** Browser-native product analytics &amp; interactive web tools like **[FunnelScope](https://github.com/AditiMondal25/funnelscope)** and **[TearDown Studio](https://github.com/AditiMondal25/teardown-studio)**
-- 💼 **Experience:** Accounts Receivable &amp; Operations Intern at **Suburban Pest Control** (Yonkers, NY · Summer–Fall 2026), optimizing enterprise ERP reconciliation and delinquency workflows
+- 💼 **Experience:** Virtual Assistant at **Infinity Business Services**, working on CRM, scheduling, billing and accounts receivable
 - 🌱 **Focusing on:** MERN Stack, **TypeScript**, **React**, and **Data Structures &amp; Algorithms**
 - 💡 **Interests:** Product engineering, hackathons, open-source contributions, and crafting clean, user-centred interfaces
 - 📫 **Reach me:** [aditiofficial.mondal@gmail.com](mailto:aditiofficial.mondal@gmail.com)
@@ -19,7 +19,6 @@
 | :--- | :--- | :--- | :--- |
 | **FunnelScope** | Browser-local SQLite WASM funnel analytics, drop-off diagnostics, and A/B test revenue sizing | React, TypeScript, Vite, SQLite | [Repo](https://github.com/AditiMondal25/funnelscope) · [Live Demo](https://funnelscope-flame.vercel.app) |
 | **TearDown Studio** | Interactive PM case study with user journey mapping, RICE prioritization, and clickable UX redesign | React, TypeScript, Vite | [Repo](https://github.com/AditiMondal25/teardown-studio) · [Live Demo](https://teardown-studio-xi.vercel.app) |
-| **PestPac AR Simulator** | Zero-dependency Accounts Receivable training simulator &amp; deterministic evaluation engine | Node.js, HTML, CSS, JavaScript | — |
 | **AR Templates App** | Operational templates web application with spreadsheet parsing and cloud persistence | Vite, Firebase, SheetJS | — |
 | **3D Ribbon Portfolio** | Interactive 3D cylindrical ribbon portfolio with poster typography and zero build dependencies | HTML5, CSS3, JavaScript | — |
 
