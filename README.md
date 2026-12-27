@@ -114,7 +114,7 @@
 ### 📞 Connect with Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/aditi-mondal-285b631b1/" target="_blank">
+  <a href="https://www.linkedin.com/in/aditimondal25/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat" height="32" alt="LinkedIn" />
   </a>
   <a href="mailto:aditiofficial.mondal@gmail.com" target="_blank">
